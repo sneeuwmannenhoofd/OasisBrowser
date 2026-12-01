@@ -1,4 +1,4 @@
-### Developement has been paused unity January 2027.
+### Developement has been paused until January 2027 because i need some time off.
 # Oasis Browser
 
 Oasis is an open source, modern, smooth, and lightweight web browser built on top of the Chromium engine. Designed from the ground up to prioritize user privacy, Oasis completely removes Google's built-in telemetry, tracking scripts, and data collection mechanisms. 
